@@ -5,6 +5,7 @@ import { DocumentAnalysisResult } from '@/components/documents/DocumentAnalysisR
 import { DocumentIntakeCard } from '@/components/documents/DocumentIntakeCard'
 import { DocumentsList } from '@/components/documents/DocumentsList'
 import { DownloadCenter } from '@/components/documents/DownloadCenter'
+import { OriginalPdfDownloads } from '@/components/documents/OriginalPdfDownloads'
 import { ProductFooter } from '@/components/layout/product-footer'
 import { ProductHeader } from '@/components/layout/product-header'
 import { Button } from '@/components/ui/button'
@@ -14,6 +15,7 @@ import { ANALYSIS_STEPS, DOCUMENTS_CONTENT } from '@/content/documents'
 import { usePlan } from '@/contexts/plan-context'
 import { saveDocument } from '@/lib/download'
 import { cn } from '@/lib/utils'
+import { isApiConfigured } from '@/services/http'
 import {
   analyzeDocument,
   getDownloadContent,
@@ -53,7 +55,9 @@ export function Documents() {
   const isMountedRef = useRef(true)
   const progressSectionRef = useRef<HTMLDivElement | null>(null)
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([])
-  const [activeTab, setActiveTab] = useState<DocumentsTab>('analyze')
+  const [activeTab, setActiveTab] = useState<DocumentsTab>(
+    isApiConfigured() ? 'downloads' : 'analyze',
+  )
   const [loadState, setLoadState] = useState<LoadState>('loading')
   const [reloadKey, setReloadKey] = useState(0)
   const [documents, setDocuments] = useState<SampleDocument[]>([])
@@ -277,7 +281,9 @@ export function Documents() {
             {DOCUMENTS_CONTENT.title}
           </h1>
           <p className="mt-2 text-base leading-relaxed text-muted-foreground">
-            {DOCUMENTS_CONTENT.description}
+            {isApiConfigured()
+              ? 'Acesse e baixe os PDFs originais já anexados à sua organização para validação.'
+              : DOCUMENTS_CONTENT.description}
           </p>
         </header>
 
@@ -355,7 +361,9 @@ export function Documents() {
                         : 'text-muted-foreground hover:text-foreground',
                     )}
                   >
-                    {tab.label}
+                    {isApiConfigured() && tab.id === 'analyze'
+                      ? 'Análise demonstrativa'
+                      : tab.label}
                   </button>
                 )
               })}
@@ -424,15 +432,19 @@ export function Documents() {
               className="mt-6"
               hidden={activeTab !== 'downloads'}
             >
-              <DownloadCenter
-                items={downloads}
-                pending={pendingDownload}
-                feedback={downloadFeedback}
-                canDownloadReports={canDownloadReports}
-                onDownload={(item, format) => {
-                  void handleDownload(item, format)
-                }}
-              />
+              {isApiConfigured() ? (
+                <OriginalPdfDownloads />
+              ) : (
+                <DownloadCenter
+                  items={downloads}
+                  pending={pendingDownload}
+                  feedback={downloadFeedback}
+                  canDownloadReports={canDownloadReports}
+                  onDownload={(item, format) => {
+                    void handleDownload(item, format)
+                  }}
+                />
+              )}
             </div>
           </>
         ) : null}

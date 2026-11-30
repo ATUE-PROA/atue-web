@@ -16,6 +16,7 @@ import { useAuth } from '@/contexts/auth-context'
 import { usePlan } from '@/contexts/plan-context'
 import { getPlanName } from '@/lib/plans'
 import { startDemoSession } from '@/services/auth'
+import { isApiConfigured } from '@/services/http'
 
 export function SubscriptionPrompt() {
   const navigate = useNavigate()
@@ -45,7 +46,7 @@ export function SubscriptionPrompt() {
           .replace('{plan}', planName)
 
   const handleExploreDemo = () => {
-    signIn(startDemoSession())
+    if (!isApiConfigured()) signIn(startDemoSession())
     subscribe('growth')
     navigate('/dashboard')
   }

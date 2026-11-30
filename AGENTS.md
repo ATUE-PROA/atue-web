@@ -1,5 +1,14 @@
 # AGENTS.md — ATUE Web
 
+## Approved original PDF download exception — 2026-11-30
+
+With VITE_API_URL configured, the downloads tab lists original PDFs already
+attached to the authenticated organization through Core's /api/v1/documents.
+Downloads use the private binary endpoint and preserve the original bytes/name.
+No generated report, TXT export, public URL or new upload/analysis flow is added.
+This supersedes the mock-only document constraint below for this tab only.
+Authentication remains in memory; other demo flows are unchanged.
+
 ## 1. Product Context
 
 `atue-web` is the main frontend SPA for **ATUE**, a B2B SaaS platform for digital compliance and information security, focused on LGPD for small and medium-sized businesses.
