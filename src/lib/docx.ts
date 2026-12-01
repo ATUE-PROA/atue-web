@@ -280,10 +280,10 @@ function formatIsoDateTime(value: string): string {
 }
 
 function buildHeaderXml(content: DownloadContent): string {
-  const documentType = escapeXml(content.documentType ?? 'Documento de demonstração')
+  const documentType = escapeXml(content.documentType ?? 'Documento gerado pelo ATUE')
 
   return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<w:hdr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:p><w:pPr><w:pStyle w:val="Header"/></w:pPr><w:r><w:rPr><w:b/><w:color w:val="2563EB"/></w:rPr><w:t>ATUE</w:t></w:r><w:r><w:tab/></w:r><w:r><w:t xml:space="preserve">${documentType} · Documento de demonstração</w:t></w:r></w:p></w:hdr>`
+<w:hdr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:p><w:pPr><w:pStyle w:val="Header"/></w:pPr><w:r><w:rPr><w:b/><w:color w:val="2563EB"/></w:rPr><w:t>ATUE</w:t></w:r><w:r><w:tab/></w:r><w:r><w:t xml:space="preserve">${documentType} · ATUE</w:t></w:r></w:p></w:hdr>`
 }
 
 function buildFooterXml(content: DownloadContent): string {
@@ -299,7 +299,7 @@ function buildCoreXml(content: DownloadContent): string {
   const iso = Number.isNaN(date.getTime()) ? '2026-09-30T09:00:00Z' : date.toISOString()
 
   return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>${escapeXml(content.title)}</dc:title><dc:subject>${escapeXml(content.documentType ?? 'Documento de demonstração')}</dc:subject><dc:creator>ATUE</dc:creator><cp:keywords>demonstração, conformidade, LGPD</cp:keywords><dc:description>${escapeXml(content.footer)}</dc:description><dcterms:created xsi:type="dcterms:W3CDTF">${iso}</dcterms:created><dcterms:modified xsi:type="dcterms:W3CDTF">${iso}</dcterms:modified></cp:coreProperties>`
+<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>${escapeXml(content.title)}</dc:title><dc:subject>${escapeXml(content.documentType ?? 'Documento gerado pelo ATUE')}</dc:subject><dc:creator>ATUE</dc:creator><cp:keywords>conformidade, LGPD</cp:keywords><dc:description>${escapeXml(content.footer)}</dc:description><dcterms:created xsi:type="dcterms:W3CDTF">${iso}</dcterms:created><dcterms:modified xsi:type="dcterms:W3CDTF">${iso}</dcterms:modified></cp:coreProperties>`
 }
 
 const APP_XML = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>

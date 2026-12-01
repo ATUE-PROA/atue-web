@@ -38,7 +38,6 @@ const {
   successDescription,
   errorTitle,
   errorDescription,
-  demoNotice,
   signInQuestion,
   signInLabel,
   plansLabel,
@@ -262,8 +261,6 @@ export function CadastroForm() {
           {isSubmitting ? submittingLabel : submitLabel}
         </Button>
       </form>
-
-      <p className="mt-5 text-xs leading-relaxed text-muted-foreground">{demoNotice}</p>
 
       <p className="mt-4 text-sm text-muted-foreground">
         {signInQuestion}{' '}

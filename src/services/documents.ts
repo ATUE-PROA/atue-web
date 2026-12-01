@@ -4,6 +4,7 @@ import {
   mockGetDownloadContent,
   mockGetDownloads,
 } from '@/mocks/documents'
+import { setLatestDiagnostic } from '@/services/diagnostic'
 import type {
   AnalysisProgressListener,
   DocumentAnalysisResult,
@@ -17,11 +18,13 @@ export function getDocuments(): Promise<SampleDocument[]> {
   return mockGetDocuments()
 }
 
-export function analyzeDocument(
+export async function analyzeDocument(
   target: DocumentAnalysisTarget,
   onProgress?: AnalysisProgressListener,
 ): Promise<DocumentAnalysisResult> {
-  return mockAnalyzeDocument(target, onProgress)
+  const result = await mockAnalyzeDocument(target, onProgress)
+  setLatestDiagnostic(result.report)
+  return result
 }
 
 export function getDownloads(): Promise<DownloadItem[]> {

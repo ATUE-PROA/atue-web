@@ -79,7 +79,7 @@ export function DangerSection() {
           <FormAlert
             tone="info"
             title={danger.successTitle}
-            description={`${danger.successDescription} Protocolo simulado: ${request.protocol}.`}
+            description={`${danger.successDescription} Protocolo: ${request.protocol}.`}
           />
         ) : null}
 

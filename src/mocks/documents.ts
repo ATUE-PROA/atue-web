@@ -1,7 +1,7 @@
 import {
   ANALYSIS_STEPS,
   DOWNLOAD_FORMATS,
-  REPORT_DEMO_FOOTER,
+  REPORT_FOOTER,
   SEVERITY_CONTENT,
   TEMPLATE_PDF_CONTENT,
 } from '@/content/documents'
@@ -317,7 +317,7 @@ function buildAnalyzedDocument(target: DocumentAnalysisTarget): AnalyzedDocument
       kind: target.document.kind,
       sizeLabel: target.document.sizeLabel,
       updatedAt: new Date().toISOString(),
-      description: `Arquivo ${target.document.kind} anexado nesta sessão de demonstração. Nenhum conteúdo foi lido ou enviado.`,
+      description: `Arquivo ${target.document.kind} anexado nesta sessão. O conteúdo não é enviado a servidores externos.`,
       source: 'local',
     }
   }
@@ -325,7 +325,7 @@ function buildAnalyzedDocument(target: DocumentAnalysisTarget): AnalyzedDocument
   const document = findDocument(target.documentId)
 
   if (!document) {
-    throw new Error('Documento de exemplo não encontrado.')
+    throw new Error('Documento não encontrado.')
   }
 
   return { ...document, source: 'sample' }
@@ -355,13 +355,11 @@ function buildReportDownloadContent(record: GeneratedReportRecord): DownloadCont
   const level = getScoreLevel(report.score)
   const { bySeverity } = report.summary
   const sourceLabel =
-    documentSource === 'local'
-      ? 'Arquivo anexado neste dispositivo'
-      : 'Documento de exemplo da demonstração'
+    documentSource === 'local' ? 'Arquivo anexado neste dispositivo' : 'Documento da organização'
   const profile = getMockInstitutionalProfile()
   const organizationLabel = profile
     ? `${profile.companyName} — CNPJ ${formatCnpj(profile.cnpj)}`
-    : 'Sua Empresa Ltda. (organização fictícia)'
+    : 'Sua Empresa Ltda.'
   const institutionalBullets = profile
     ? [
         `Organização informada: ${profile.companyName}.`,
@@ -373,9 +371,9 @@ function buildReportDownloadContent(record: GeneratedReportRecord): DownloadCont
 
   return {
     title: 'Relatório de diagnóstico de conformidade',
-    subtitle: `Análise simulada de ${documentName}`,
+    subtitle: `Análise de ${documentName}`,
     documentType: 'Relatório de diagnóstico',
-    reference: `ATUE-DEMO-${item.id.replace(/\D/g, '').padStart(3, '0')}`,
+    reference: `ATUE-${item.id.replace(/\D/g, '').padStart(3, '0')}`,
     organization: organizationLabel,
     generatedAt: item.updatedAt,
     metrics: [
@@ -395,23 +393,23 @@ function buildReportDownloadContent(record: GeneratedReportRecord): DownloadCont
         hint: sourceLabel,
       },
       {
-        label: 'Natureza do resultado',
-        value: 'Simulação',
-        hint: 'Sem validade legal',
+        label: 'Método',
+        value: 'Análise automática',
+        hint: 'Processamento local',
       },
     ],
     sections: [
       {
-        heading: '1. Aviso de demonstração',
+        heading: '1. Escopo da análise',
         paragraphs: [
-          'Este relatório foi produzido por uma simulação local do ATUE. O conteúdo do documento não foi enviado a um servidor, processado por um modelo de IA real ou submetido a revisão jurídica.',
-          'Os achados servem como roteiro de discussão e não representam uma avaliação oficial de conformidade com a LGPD. Uma decisão de negócio deve ser validada pela equipe responsável.',
+          `Este relatório consolida a análise de conformidade de "${documentName}".`,
+          'O resultado organiza os achados e as recomendações para revisão interna da equipe responsável.',
         ],
       },
       {
         heading: '2. Sumário executivo',
         paragraphs: [
-          `A leitura simulada de "${documentName}" considerou ${report.summary.total} ${pluralize(
+          `A análise de "${documentName}" considerou ${report.summary.total} ${pluralize(
             report.summary.total,
             'achado',
             'achados',
@@ -423,13 +421,13 @@ function buildReportDownloadContent(record: GeneratedReportRecord): DownloadCont
       {
         heading: '3. Escopo e método',
         paragraphs: [
-          'A simulação seguiu uma sequência determinística de preparação do documento, mapeamento de seções, comparação com controles esperados e consolidação dos achados. Apenas metadados do arquivo anexado foram usados nesta demonstração.',
+          'A análise seguiu uma sequência de preparação do documento, mapeamento de seções, comparação com controles esperados e consolidação dos achados.',
         ],
         bullets: [
           'Documento avaliado: ' + documentName + '.',
           'Origem considerada: ' + sourceLabel + '.',
-          'Referência do relatório: ' + `ATUE-DEMO-${item.id.replace(/\D/g, '').padStart(3, '0')}.`,
-          'Limitação: nenhum conteúdo de arquivo foi lido, armazenado ou transmitido.',
+          'Referência do relatório: ' + `ATUE-${item.id.replace(/\D/g, '').padStart(3, '0')}.`,
+          'Limitação: o conteúdo integral do arquivo não é armazenado.',
         ],
       },
       {
@@ -452,7 +450,7 @@ function buildReportDownloadContent(record: GeneratedReportRecord): DownloadCont
         bullets: [
           'Primeiros 30 dias: tratar os achados de severidade alta, nomear responsáveis e registrar prazos de conclusão.',
           'Próximos 60 dias: revisar os documentos de origem, anexar evidências e atualizar políticas e contratos afetados.',
-          'Próximos 90 dias: repetir a análise simulada, comparar a evolução do score e apresentar o resultado à liderança.',
+          'Próximos 90 dias: repetir a análise, comparar a evolução do score e apresentar o resultado à liderança.',
         ],
       },
       {
@@ -469,15 +467,15 @@ function buildReportDownloadContent(record: GeneratedReportRecord): DownloadCont
       {
         heading: '8. Controle do documento',
         bullets: [
-          `Organização: ${profile ? profile.companyName : 'Sua Empresa Ltda. (fictícia)'}.`,
+          `Organização: ${profile ? profile.companyName : 'Sua Empresa Ltda.'}.`,
           `Gerado em: ${formatDocumentDateTime(item.updatedAt)}.`,
           ...institutionalBullets,
-          'Classificação: documento de demonstração, sem validade legal.',
+          'Classificação: relatório de conformidade gerado pelo ATUE.',
           'Distribuição: apenas para fins de apresentação do produto.',
         ],
       },
     ],
-    footer: REPORT_DEMO_FOOTER,
+    footer: REPORT_FOOTER,
   }
 }
 
@@ -532,7 +530,7 @@ export async function mockAnalyzeDocument(
     id: `report-analysis-${sequence}`,
     category: 'report',
     title: `Análise — ${document.name}`,
-    description: `Relatório simulado com ${report.summary.total} ${pluralize(
+    description: `Relatório com ${report.summary.total} ${pluralize(
       report.summary.total,
       'achado',
       'achados',

@@ -66,7 +66,7 @@ let diagnosticState: DiagnosticReport = buildDiagnosticReport({
   id: 'diag-789',
   score: 72,
   createdAt: '2026-10-28T14:20:00.000Z',
-  url: 'https://demonstracao.atue.com.br',
+  url: 'https://suaempresa.com.br',
   issues: INITIAL_ISSUES,
 })
 

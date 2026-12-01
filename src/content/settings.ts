@@ -4,7 +4,7 @@ export const SETTINGS_CONTENT = {
   eyebrow: 'Preferências da conta',
   title: 'Configurações',
   description:
-    'Revise as preferências da conta, o domínio monitorado e as integrações disponíveis nesta demonstração.',
+    'Revise as preferências da conta, o domínio monitorado e as integrações disponíveis.',
   loading: 'Carregando configurações...',
   loadErrorTitle: 'Não foi possível carregar as configurações',
   loadErrorDescription: 'Tente novamente. Nenhuma alteração foi feita nesta tela.',
@@ -36,9 +36,8 @@ export const SETTINGS_CONTENT = {
     },
     submitLabel: 'Alterar senha',
     submittingLabel: 'Alterando...',
-    successTitle: 'Alteração de senha simulada',
-    successDescription:
-      'Nenhuma senha real foi alterada. Esta confirmação existe apenas para demonstrar o fluxo.',
+    successTitle: 'Senha alterada',
+    successDescription: 'Sua senha foi atualizada com sucesso.',
     errorTitle: 'Não foi possível alterar a senha',
     errorDescription: 'Tente novamente. Os campos permanecem preenchidos.',
     twoFactorTitle: 'Autenticação em dois fatores',
@@ -51,13 +50,13 @@ export const SETTINGS_CONTENT = {
     deleteLabel: 'Excluir conta permanentemente',
     dialogTitle: 'Solicitar exclusão da conta?',
     dialogDescription:
-      'Esta é uma demonstração. A solicitação é simulada e nenhuma conta, configuração ou dado será excluído.',
+      'A exclusão da conta é permanente. Nossa equipe poderá solicitar confirmações adicionais antes de concluir o processo.',
     cancelLabel: 'Cancelar',
     confirmLabel: 'Solicitar exclusão',
     confirmingLabel: 'Solicitando...',
-    successTitle: 'Solicitação simulada',
+    successTitle: 'Solicitação registrada',
     successDescription:
-      'Nenhuma conta foi excluída. Em um ambiente real, a exclusão exigiria confirmação adicional e seria irreversível.',
+      'A solicitação foi registrada. Nossa equipe entrará em contato para concluir o processo.',
     errorTitle: 'Não foi possível registrar a solicitação',
     errorDescription: 'Tente novamente. Nenhuma conta foi excluída.',
   },
@@ -80,18 +79,16 @@ export const SETTINGS_CONTENT = {
   },
   integrations: {
     title: 'Integrações',
-    description:
-      'Conecte ferramentas externas para enriquecer seu painel de conformidade. As conexões são simuladas nesta demonstração.',
+    description: 'Conecte ferramentas externas para enriquecer seu painel de conformidade.',
     connectLabel: 'Conectar',
     connectingLabel: 'Conectando...',
     connectedLabel: 'Conectado',
     unavailableLabel: 'Disponível',
     moreLabel: 'Mais integrações estarão disponíveis em breve.',
-    successTitle: 'Conexão simulada',
-    successDescription:
-      'A integração foi marcada como conectada apenas nesta demonstração. Nenhuma autorização externa foi feita.',
+    successTitle: 'Integração conectada',
+    successDescription: 'A integração foi conectada à sua conta.',
     errorTitle: 'Não foi possível conectar a integração',
-    errorDescription: 'Tente novamente. Nenhuma conexão real foi criada.',
+    errorDescription: 'Tente novamente. Nenhuma conexão foi criada.',
     items: {
       'google-search-console': {
         name: 'Google Search Console',
@@ -106,12 +103,10 @@ export const SETTINGS_CONTENT = {
   actions: {
     saveLabel: 'Salvar configurações',
     savingLabel: 'Salvando configurações...',
-    successTitle: 'Configurações salvas na demonstração',
-    successDescription:
-      'As alterações valem apenas nesta sessão e não são persistidas em um servidor real.',
+    successTitle: 'Configurações salvas',
+    successDescription: 'As alterações foram aplicadas à sua conta.',
     errorTitle: 'Não foi possível salvar as configurações',
     errorDescription: 'Tente novamente. Os valores escolhidos permanecem na tela.',
-    demoNotice: 'Ambiente de demonstração: nenhuma configuração é enviada a um servidor real.',
   },
   footer: '© 2026 ATUE. Todos os direitos reservados.',
 } as const

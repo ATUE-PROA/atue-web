@@ -177,7 +177,7 @@ function buildBlocks(content: DownloadContent): AnyBlock[] {
     {
       type: 'eyebrow',
       lines: wrapText(
-        `ATUE · ${content.documentType ?? 'Documento de demonstração'}`,
+        `ATUE · ${content.documentType ?? 'Documento gerado pelo ATUE'}`,
         8,
         CONTENT_WIDTH,
         true,
@@ -496,7 +496,7 @@ function renderHeader(content: DownloadContent): string[] {
   return [
     textCommand(headerLabel, MARGIN, 806, 8, true, MUTED_COLOR),
     textCommand(
-      'DOCUMENTO DE DEMONSTRAÇÃO',
+      'DOCUMENTO GERADO PELO ATUE',
       PAGE_WIDTH - MARGIN,
       806,
       7,

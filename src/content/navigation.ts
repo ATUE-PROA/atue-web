@@ -21,7 +21,7 @@ export const PRODUCT_FOOTER_LINKS = [
   { to: '/', label: 'Site' },
 ] as const satisfies readonly AppNavLink[]
 
-/** Páginas institucionais da demonstração, compartilhadas pelos dois rodapés. */
+/** Páginas institucionais compartilhadas pelos dois rodapés. */
 export const LEGAL_LINKS = [
   { to: '/contato', label: 'Contato' },
   { to: '/privacidade', label: 'Privacidade' },

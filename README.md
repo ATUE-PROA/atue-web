@@ -184,4 +184,5 @@ A rota `/documents` concentra o painel de achados, a análise simulada de docume
 - As configurações da conta são simuladas e voltam ao estado inicial ao recarregar a página.
 - O perfil da conta também é simulado: salvar altera apenas o estado em memória e a foto não é enviada nem persistida.
 - A análise de documentos, os achados e a IA são simulações locais. O arquivo anexado permanece no dispositivo e somente metadados são usados; nenhum conteúdo real é lido, enviado ou armazenado.
+- O painel mantém em memória o último resultado gerado (diagnóstico do site ou análise de documento) para preservá-lo entre navegações; recarregar a página limpa o cache.
 - Os PDFs, DOCX e TXT são gerados no navegador com marca de demonstração e não representam relatórios oficiais nem garantia de conformidade.

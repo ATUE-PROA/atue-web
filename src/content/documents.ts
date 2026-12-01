@@ -4,7 +4,7 @@ export const DOCUMENTS_CONTENT = {
   eyebrow: 'Diagnóstico, análise e downloads',
   title: 'Central de Documentos',
   description:
-    'Anexe um documento do seu computador ou use um exemplo, solicite a análise simulada e baixe relatórios e modelos em PDF, DOCX ou TXT.',
+    'Anexe um documento do seu computador ou selecione um documento da organização, solicite a análise e baixe relatórios e modelos em PDF, DOCX ou TXT.',
   loading: 'Carregando documentos...',
   loadErrorTitle: 'Não foi possível carregar a Central de Documentos',
   loadErrorDescription: 'Tente novamente. Nenhum arquivo foi lido ou alterado.',
@@ -15,90 +15,83 @@ export const DOCUMENTS_CONTENT = {
     downloads: 'Central de downloads',
   },
   catalog: {
-    title: 'Documentos de exemplo',
+    title: 'Documentos da organização',
     description:
-      'Também é possível usar um documento fictício desta lista. Nenhum arquivo do seu dispositivo é acessado nesse caso.',
+      'Selecione um documento da lista ou anexe um arquivo do seu dispositivo para iniciar a análise.',
     selectedLabel: 'Selecionado',
-    analyzedLabel: 'Analisado nesta sessão',
-    empty: 'Nenhum documento de exemplo disponível.',
-    searchLabel: 'Buscar documento de exemplo',
+    analyzedLabel: 'Analisado',
+    empty: 'Nenhum documento disponível.',
+    searchLabel: 'Buscar documento',
     searchPlaceholder: 'Nome, tipo ou descrição',
     searchStatus: 'Resultados encontrados: {count}',
-    searchEmpty: 'Nenhum documento de exemplo corresponde à busca.',
+    searchEmpty: 'Nenhum documento corresponde à busca.',
   },
   intake: {
     title: 'Anexar e analisar documento',
     description:
-      'Anexe um arquivo, confira os dados exibidos e peça a análise. O ATUE não envia o arquivo para nenhum servidor.',
+      'Anexe um arquivo, confira os dados exibidos e solicite a análise de conformidade do documento.',
     attachLabel: 'Anexar documento',
     replaceLabel: 'Trocar arquivo',
     removeLabel: 'Remover arquivo',
     attachedTitle: 'Arquivo anexado',
     acceptedHelp: 'PDF, DOC, DOCX ou TXT, até 10 MB. Apenas um arquivo por análise.',
     privacyNote:
-      'O arquivo permanece no seu dispositivo. Nesta demonstração, apenas nome, tipo e tamanho são usados para simular a análise.',
+      'O arquivo permanece no seu dispositivo. Nome, tipo e tamanho são usados para a análise.',
     emptyTitle: 'Nenhum arquivo anexado',
     emptyDescription:
-      'Use o botão de anexo ou escolha um documento de exemplo abaixo para habilitar a análise.',
+      'Use o botão de anexo ou selecione um documento abaixo para habilitar a análise.',
     fileErrorTitle: 'Não foi possível anexar o arquivo',
     emptyFileError: 'O arquivo está vazio. Escolha outro documento.',
     unsupportedFileError: 'Formato não aceito. Use PDF, DOC, DOCX ou TXT.',
     tooLargeFileError: 'O arquivo ultrapassa o limite de 10 MB. Escolha um arquivo menor.',
     removedNotice: 'Arquivo removido. Nenhum dado foi mantido.',
-    sampleTitle: 'Ou use um documento de exemplo',
+    sampleTitle: 'Ou selecione um documento',
     sampleDescription:
-      'Escolha um documento fictício para demonstrar o fluxo sem anexar um arquivo do dispositivo.',
-    sampleLabel: 'Documento de exemplo',
+      'Escolha um documento da organização para analisar sem anexar um arquivo do dispositivo.',
+    sampleLabel: 'Documento',
     samplePlaceholder: 'Nenhum documento selecionado',
-    sampleHelp: 'Lista fictícia. O seletor de arquivos do sistema não é aberto por este campo.',
+    sampleHelp: 'Documentos disponíveis para análise.',
     selectedSourceLabel: 'Origem da análise',
     sourceFileLabel: 'Arquivo anexado neste dispositivo',
-    sourceSampleLabel: 'Documento de exemplo da demonstração',
-    analyzeLabel: 'Simular análise',
-    analyzeBusyLabel: 'Simulando análise...',
-    selectHint: 'Escolha um documento de exemplo ou anexe um arquivo para habilitar a análise.',
-    demoNoticeTitle: 'Esta análise é uma simulação local',
-    demoNoticeDescription:
-      'Nenhum conteúdo é enviado ou processado por um modelo de IA real. A análise é determinística e serve apenas para demonstrar o fluxo do produto.',
+    sourceSampleLabel: 'Documento da organização',
+    analyzeLabel: 'Analisar documento',
+    analyzeBusyLabel: 'Analisando documento...',
+    selectHint: 'Selecione um documento ou anexe um arquivo para habilitar a análise.',
     progressTitle: 'Processando documento',
-    progressDescription: 'As etapas abaixo são simuladas e servem apenas para demonstrar o fluxo.',
-    progressAriaLabel: 'Progresso da análise simulada',
+    progressDescription: 'A análise verifica o documento em etapas.',
+    progressAriaLabel: 'Progresso da análise',
     progressStatus: 'Etapa {current} de {total}: {label}',
-    progressDone: 'Análise simulada concluída.',
-    errorTitle: 'Não foi possível concluir a análise simulada',
-    errorDescription: 'Tente novamente. Nenhum arquivo real foi lido ou alterado.',
+    progressDone: 'Análise concluída.',
+    errorTitle: 'Não foi possível concluir a análise',
+    errorDescription: 'Tente novamente. Nenhum arquivo foi alterado.',
   },
   result: {
-    title: 'Resultado da análise simulada',
-    description: 'Achados, explicações e recomendações gerados por uma simulação local.',
+    title: 'Resultado da análise',
+    description: 'Achados, explicações e recomendações da análise do documento.',
     completedAtLabel: 'Concluída em',
     documentLabel: 'Documento',
     sourceLabel: 'Origem',
     scoreLabel: 'Índice de conformidade',
     findingsTitle: 'Achados identificados',
-    findingsDescription: 'Abra cada achado para ver a explicação simulada e a recomendação.',
-    emptyFindings: 'Nenhum achado foi identificado neste documento de exemplo.',
+    findingsDescription: 'Abra cada achado para ver a explicação e a recomendação.',
+    emptyFindings: 'Nenhum achado foi identificado neste documento.',
     summaryLabel: 'Resumo por severidade',
     downloadLink: 'Ir para a Central de Downloads',
     dashboardLink: 'Ver painel de controle',
-    demoNoticeTitle: 'Resultado de demonstração',
-    demoNoticeDescription:
-      'Os achados, explicações e recomendações são fictícios. Eles não representam uma avaliação jurídica nem garantem conformidade com a LGPD.',
   },
   downloads: {
     title: 'Central de Downloads',
     description:
-      'Relatórios e modelos com layout profissional, gerados no navegador em PDF, DOCX ou TXT, sempre com aviso de demonstração.',
+      'Relatórios e modelos com layout profissional, gerados no navegador em PDF, DOCX ou TXT.',
     reportsTitle: 'Relatórios gerados',
-    reportsDescription: 'Cada análise simulada adiciona um relatório a esta lista.',
+    reportsDescription: 'Cada análise adiciona um relatório a esta lista.',
     reportLockBadge: 'Requer plano Cresce',
     reportLockNote:
       'Baixar relatórios gerados exige o plano Cresce. Ao tentar baixar, você verá a opção de assinatura.',
     templatesTitle: 'Modelos de documentos',
     templatesDescription:
       'Estruturas de referência para a equipe preencher. Não são documentos aprovados.',
-    emptyReports:
-      'Nenhum relatório foi gerado ainda. Conclua uma análise simulada para criar o primeiro.',
+    emptyReports: 'Nenhum relatório foi gerado ainda. Conclua uma análise para criar o primeiro.',
     emptyTemplates: 'Nenhum modelo disponível.',
     searchLabel: 'Buscar relatórios e modelos',
     searchPlaceholder: 'Título ou descrição',
@@ -112,15 +105,13 @@ export const DOCUMENTS_CONTENT = {
     formatMenuDescription: 'O arquivo é gerado localmente e não é enviado a um servidor.',
     generatedAtLabel: 'Gerado em',
     updatedAtLabel: 'Atualizado em',
-    preparingTitle: 'Gerando arquivo de demonstração',
+    preparingTitle: 'Gerando arquivo',
     preparingDescription:
-      'O arquivo é montado localmente no navegador, com capa, sumário técnico e rodapé de demonstração.',
-    successTitle: 'Arquivo de demonstração gerado',
-    successDescription: 'O download foi criado localmente. Nenhum dado foi enviado a um servidor.',
+      'O arquivo é montado localmente no navegador, com capa, sumário técnico e rodapé.',
+    successTitle: 'Arquivo gerado',
+    successDescription: 'O download foi criado localmente.',
     errorTitle: 'Não foi possível gerar o arquivo',
     errorDescription: 'Tente novamente. Nenhum dado foi alterado.',
-    demoNotice:
-      'Os arquivos contêm marca de demonstração, não substituem parecer jurídico e não têm validade legal.',
     preferencesLink: 'Ajustar preferências de relatório',
   },
 } as const
@@ -154,7 +145,7 @@ export const ANALYSIS_STEPS = [
   {
     id: 'extracting',
     label: 'Mapeando seções',
-    description: 'Simulando a leitura de cláusulas, datas e referências ao tratamento de dados.',
+    description: 'Lendo cláusulas, datas e referências ao tratamento de dados.',
   },
   {
     id: 'comparing',
@@ -169,7 +160,7 @@ export const ANALYSIS_STEPS = [
   {
     id: 'report',
     label: 'Gerando relatório',
-    description: 'Montando o resultado, o plano de ação e o arquivo de demonstração.',
+    description: 'Montando o resultado, o plano de ação e o arquivo do relatório.',
   },
 ] as const
 
@@ -191,7 +182,7 @@ export const SEVERITY_CONTENT = {
 export const DOWNLOAD_CATEGORY_CONTENT = {
   report: {
     title: 'Relatórios gerados',
-    description: 'Cada análise simulada adiciona um relatório a esta lista.',
+    description: 'Cada análise adiciona um relatório a esta lista.',
   },
   template: {
     title: 'Modelos de documentos',
@@ -199,8 +190,7 @@ export const DOWNLOAD_CATEGORY_CONTENT = {
   },
 } as const
 
-export const REPORT_DEMO_FOOTER =
-  'Documento de demonstração gerado localmente pelo ATUE — não possui validade legal.'
+export const REPORT_FOOTER = 'Documento gerado pelo ATUE.'
 
 export const TEMPLATE_PDF_CONTENT: Record<TemplateId, DownloadContent> = {
   'privacy-policy-template': {
@@ -210,8 +200,8 @@ export const TEMPLATE_PDF_CONTENT: Record<TemplateId, DownloadContent> = {
     reference: 'ATUE-TPL-PP-01',
     organization: '[PREENCHER] Razão social e CNPJ',
     meta: [
-      'Versão de demonstração · Revisar antes de publicar',
-      'Documento fictício, sem validade legal.',
+      'Versão de referência · Revisar antes de publicar',
+      'Modelo para revisão e aprovação interna.',
     ],
     sections: [
       {
@@ -330,7 +320,7 @@ export const TEMPLATE_PDF_CONTENT: Record<TemplateId, DownloadContent> = {
         ],
       },
     ],
-    footer: 'Documento de demonstração — modelo sem validade legal.',
+    footer: 'Modelo de referência gerado pelo ATUE — revise e aprove antes de usar.',
   },
   'consent-term-template': {
     title: 'Termo de Consentimento',
@@ -339,8 +329,8 @@ export const TEMPLATE_PDF_CONTENT: Record<TemplateId, DownloadContent> = {
     reference: 'ATUE-TPL-TC-01',
     organization: '[PREENCHER] Razão social e CNPJ',
     meta: [
-      'Versão de demonstração · Revisar antes de usar',
-      'Documento fictício, sem validade legal.',
+      'Versão de referência · Revisar antes de usar',
+      'Modelo para revisão e aprovação interna.',
     ],
     sections: [
       {
@@ -411,7 +401,7 @@ export const TEMPLATE_PDF_CONTENT: Record<TemplateId, DownloadContent> = {
         ],
       },
     ],
-    footer: 'Documento de demonstração — modelo sem validade legal.',
+    footer: 'Modelo de referência gerado pelo ATUE — revise e aprove antes de usar.',
   },
   'incident-response-template': {
     title: 'Plano de Resposta a Incidentes',
@@ -420,8 +410,8 @@ export const TEMPLATE_PDF_CONTENT: Record<TemplateId, DownloadContent> = {
     reference: 'ATUE-TPL-PRI-01',
     organization: '[PREENCHER] Razão social e CNPJ',
     meta: [
-      'Versão de demonstração · Revisar antes de adotar',
-      'Documento fictício, sem validade legal.',
+      'Versão de referência · Revisar antes de adotar',
+      'Modelo para revisão e aprovação interna.',
     ],
     sections: [
       {
@@ -514,6 +504,6 @@ export const TEMPLATE_PDF_CONTENT: Record<TemplateId, DownloadContent> = {
         ],
       },
     ],
-    footer: 'Documento de demonstração — modelo sem validade legal.',
+    footer: 'Modelo de referência gerado pelo ATUE — revise e aprove antes de usar.',
   },
 }

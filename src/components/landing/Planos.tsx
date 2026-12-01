@@ -79,8 +79,7 @@ export default function Planos() {
       </Stagger>
 
       <p className="mt-6 text-xs leading-relaxed text-muted-foreground">
-        Valores ilustrativos de demonstração. A assinatura é simulada no navegador e nenhuma
-        cobrança é feita.
+        Valores em reais, por mês. Consulte as condições de cada plano.
       </p>
     </section>
   )

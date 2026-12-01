@@ -12,7 +12,7 @@ export const LOGIN_CONTENT = {
     },
   },
   title: 'Entrar na sua conta',
-  description: 'Preencha seus dados ou explore o produto sem cadastro.',
+  description: 'Preencha seus dados para acessar sua conta.',
   fields: {
     email: {
       label: 'E-mail corporativo',
@@ -28,27 +28,22 @@ export const LOGIN_CONTENT = {
   },
   recovery: {
     trigger: 'Esqueci minha senha',
-    title: 'Recuperação de senha simulada',
+    title: 'Recuperação de senha',
     description:
-      'Esta demonstração não envia e-mails e não tem um serviço de recuperação. Nenhuma senha será redefinida. Para conhecer o produto, feche este aviso e use “Entrar na demonstração”.',
+      'Para redefinir sua senha, entre em contato com o suporte pelo e-mail suporte@atue.com.br.',
     action: 'Entendi',
   },
   submitLabel: 'Entrar',
   submittingLabel: 'Entrando...',
   errorTitle: 'Não foi possível entrar',
   errorDescription: 'Verifique os dados e tente novamente.',
-  demo: {
-    cta: 'Entrar na demonstração',
-    note: 'Abre o painel com dados fictícios e acesso de demonstração. Nenhuma cobrança é feita e nada é salvo.',
-  },
   legal: {
     intro: 'Ao continuar, você concorda com os',
     terms: 'Termos de uso',
     conjunction: 'e a',
     privacy: 'Política de privacidade',
-    suffix: 'desta demonstração.',
+    suffix: 'da ATUE.',
   },
-  demoNotice: 'Este é um ambiente de demonstração: nenhuma conta real será criada.',
   signUpQuestion: 'Ainda não tem conta?',
   signUpLabel: 'Criar conta',
   plansLabel: 'Ver planos',

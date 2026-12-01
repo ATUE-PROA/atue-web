@@ -59,7 +59,6 @@ const {
   successDescription,
   errorTitle,
   errorDescription,
-  demoNotice,
 } = FORM_CONTENT
 
 function CnpjLookupStatus({ status }: { status: LookupStatus }) {
@@ -688,8 +687,6 @@ export function DocumentForm() {
               )}
             </div>
           </form>
-
-          <p className="mt-5 text-xs leading-relaxed text-muted-foreground">{demoNotice}</p>
         </>
       )}
 

@@ -1,7 +1,6 @@
 export const DIAGNOSTICS_CONTENT = {
   page: {
     title: 'Painel',
-    demoBadge: 'Demonstração',
     cta: 'Gerar análise',
     ctaUpdate: 'Atualizar análise',
   },
@@ -10,7 +9,7 @@ export const DIAGNOSTICS_CONTENT = {
     scaleNote: 'de 100',
     updatedLabel: 'Última análise em',
     disclaimer:
-      'Indicador demonstrativo. Não é certificação, laudo nem garantia de conformidade com a LGPD.',
+      'Índice calculado a partir dos sinais públicos do site. Não é certificação, laudo nem garantia de conformidade com a LGPD.',
     dimensionsLabel: 'O que é avaliado',
     dimensions: [
       'Transparência: política de privacidade acessível e finalidades de tratamento.',
@@ -45,7 +44,7 @@ export const DIAGNOSTICS_CONTENT = {
     submitLabel: 'Analisar',
     updateSubmitLabel: 'Atualizar',
     submittingLabel: 'Analisando…',
-    helpText: 'Análise simulada. Nenhum site é acessado e o resultado anterior é substituído.',
+    helpText: 'A análise consulta o site informado e substitui o resultado anterior.',
     successTitle: 'Análise atualizada',
     successDescription: 'O resultado no topo da página foi atualizado para a URL informada.',
     errorTitle: 'Não foi possível analisar',
@@ -67,5 +66,5 @@ export const DIAGNOSTICS_CONTENT = {
     description:
       'A análise não pôde ser concluída pelo serviço de IA. As pendências exibidas vêm do catálogo de referência e podem estar incompletas.',
   },
-  footerNote: 'Dados de demonstração. O resultado não garante conformidade com a LGPD.',
+  footerNote: 'Resultado informativo. O índice não garante conformidade com a LGPD.',
 } as const

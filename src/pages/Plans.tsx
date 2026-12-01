@@ -1,4 +1,4 @@
-import { ArrowLeft, Compass } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 import { Link, useNavigate } from 'react-router-dom'
 
 import { PublicHeader } from '@/components/layout/public-header'
@@ -8,8 +8,6 @@ import { PlanCard } from '@/components/plans/PlanCard'
 import { PlanComparison } from '@/components/plans/PlanComparison'
 import { PlanFaq } from '@/components/plans/PlanFaq'
 import { SupportCard } from '@/components/plans/SupportCard'
-import { Button } from '@/components/ui/button'
-import { FormAlert } from '@/components/ui/form-alert'
 import { Reveal, Stagger } from '@/components/ui/reveal'
 import { PLANS, PLANS_CONTENT } from '@/content/plans'
 import { useAuth } from '@/contexts/auth-context'
@@ -22,7 +20,7 @@ const backLinkClasses =
 export function Plans() {
   const navigate = useNavigate()
   const { user } = useAuth()
-  const { activePlan, requestSubscription, subscribe } = usePlan()
+  const { activePlan, requestSubscription } = usePlan()
 
   const handleSelectPlan = (planId: PlanId) => {
     if (planId === activePlan) {
@@ -31,14 +29,6 @@ export function Plans() {
     }
 
     requestSubscription(planId)
-  }
-
-  const handleExploreDemo = () => {
-    if (!activePlan) {
-      subscribe('growth')
-    }
-
-    navigate('/dashboard')
   }
 
   return (
@@ -59,35 +49,6 @@ export function Plans() {
             <h1 className="text-display mt-4 text-foreground">{PLANS_CONTENT.hero.title}</h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
               {PLANS_CONTENT.hero.description}
-            </p>
-          </div>
-
-          <div className="mt-8 max-w-3xl">
-            <FormAlert
-              tone="info"
-              title={PLANS_CONTENT.demoBanner.title}
-              description={PLANS_CONTENT.demoBanner.description}
-            />
-          </div>
-
-          <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
-            {user ? (
-              <Button type="button" variant="outline" size="xl" onClick={handleExploreDemo}>
-                <Compass aria-hidden="true" />
-                {PLANS_CONTENT.demoBanner.loggedInCta}
-              </Button>
-            ) : (
-              <Button asChild variant="outline" size="xl">
-                <Link to="/login">
-                  <Compass aria-hidden="true" />
-                  {PLANS_CONTENT.demoBanner.loggedOutCta}
-                </Link>
-              </Button>
-            )}
-            <p className="max-w-md text-xs leading-relaxed text-muted-foreground">
-              {user
-                ? PLANS_CONTENT.demoBanner.loggedInNote
-                : PLANS_CONTENT.demoBanner.loggedOutNote}
             </p>
           </div>
 

@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react'
-import { FlaskConical, RefreshCcw } from 'lucide-react'
+import { RefreshCcw } from 'lucide-react'
 
 import {
   DiagnosticRequestForm,
@@ -165,11 +165,7 @@ export function Dashboard() {
     <DashboardShell>
       <header className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="min-w-0">
-          <p className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
-            <FlaskConical aria-hidden="true" className="size-3.5" />
-            {page.demoBadge}
-          </p>
-          <h1 className="mt-2 text-3xl font-bold tracking-tight text-foreground">{page.title}</h1>
+          <h1 className="text-3xl font-bold tracking-tight text-foreground">{page.title}</h1>
         </div>
 
         <Button asChild variant="brand" size="xl" className="w-full sm:w-auto">

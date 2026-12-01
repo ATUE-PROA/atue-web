@@ -84,7 +84,7 @@ function formatMetric(metric: DownloadMetric): string[] {
 }
 
 function buildHeader(content: DownloadContent): string[] {
-  const lines = ['ATUE', 'DOCUMENTO DE DEMONSTRAÇÃO', RULE, content.title.toUpperCase()]
+  const lines = ['ATUE', 'DOCUMENTO GERADO PELO ATUE', RULE, content.title.toUpperCase()]
 
   if (content.subtitle) {
     lines.push(...wrapText(content.subtitle, LINE_WIDTH))

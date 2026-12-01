@@ -194,10 +194,6 @@ export function Settings() {
                       ? SETTINGS_CONTENT.actions.savingLabel
                       : SETTINGS_CONTENT.actions.saveLabel}
                   </Button>
-
-                  <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
-                    {SETTINGS_CONTENT.actions.demoNotice}
-                  </p>
                 </div>
               </div>
             </form>

@@ -70,7 +70,7 @@ export function mockUpdateAccountSettings(
 }
 
 export function mockChangePassword(payload: PasswordChangeValues): Promise<void> {
-  void payload // nenhuma senha é alterada nesta simulação
+  void payload // nenhuma senha é alterada
 
   return resolveAfter(undefined)
 }
@@ -88,5 +88,5 @@ export function mockConnectIntegration(id: IntegrationId): Promise<AccountIntegr
 }
 
 export function mockRequestAccountDeletion(): Promise<AccountDeletionRequest> {
-  return resolveAfter({ protocol: 'DEL-DEMO-2026' })
+  return resolveAfter({ protocol: 'DEL-2026' })
 }

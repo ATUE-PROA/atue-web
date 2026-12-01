@@ -91,7 +91,7 @@ export function FindingsList({
                         {issue.explanation ? (
                           <div>
                             <p className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
-                              Explicação simulada
+                              Explicação
                             </p>
                             <p className="mt-1 text-sm leading-relaxed text-foreground">
                               {issue.explanation}

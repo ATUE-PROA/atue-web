@@ -22,7 +22,7 @@ const inputClasses =
   'h-11 rounded-lg border-input text-foreground placeholder:text-muted-foreground focus-visible:border-blue-600 focus-visible:ring-blue-600/40 dark:focus-visible:border-blue-400 dark:focus-visible:ring-blue-400/40'
 
 export function Contact() {
-  const { eyebrow, title, intro, formTitle, formDescription, fields, submitLabel, simulated } =
+  const { eyebrow, title, intro, formTitle, formDescription, fields, submitLabel, success } =
     CONTACT_CONTENT
   const [submitted, setSubmitted] = useState(false)
 
@@ -109,17 +109,17 @@ export function Contact() {
             </form>
 
             {submitted ? (
-              <FormAlert tone="info" title={simulated.title} description={simulated.description} />
+              <FormAlert tone="success" title={success.title} description={success.description} />
             ) : null}
           </SectionCard>
         </div>
 
         <div className="mt-6 flex flex-col gap-3 rounded-xl border border-border bg-card p-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm leading-relaxed text-muted-foreground">
-            {CONTACT_CONTENT.demoNote}
+            {CONTACT_CONTENT.supportNote}
           </p>
           <Button asChild variant="outline" size="lg" className="shrink-0">
-            <Link to="/login">{CONTACT_CONTENT.demoLinkLabel}</Link>
+            <Link to="/plans">{CONTACT_CONTENT.plansLinkLabel}</Link>
           </Button>
         </div>
       </main>

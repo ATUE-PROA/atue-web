@@ -211,10 +211,6 @@ export function Profile() {
                       )}
                       {isSubmitting ? actions.savingLabel : actions.saveLabel}
                     </Button>
-
-                    <p className="mt-3 text-center text-xs leading-relaxed text-muted-foreground">
-                      {actions.demoNotice}
-                    </p>
                   </div>
                 </div>
               </form>

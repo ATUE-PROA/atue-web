@@ -137,7 +137,7 @@ export default function LandingHero() {
           </div>
 
           <p className="mt-5 text-sm text-muted-foreground">
-            Demonstração. Nenhum dado real é analisado.{' '}
+            Índice calculado a partir dos sinais públicos do site.{' '}
             <Link
               to="/privacidade"
               className="font-medium text-foreground underline-offset-4 hover:underline"

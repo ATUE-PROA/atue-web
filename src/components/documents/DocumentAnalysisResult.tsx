@@ -121,12 +121,6 @@ export function DocumentAnalysisResult({ result, onShowDownloads }: DocumentAnal
         </div>
       </div>
 
-      <FormAlert
-        tone="info"
-        title={DOCUMENTS_CONTENT.result.demoNoticeTitle}
-        description={DOCUMENTS_CONTENT.result.demoNoticeDescription}
-      />
-
       {report.degraded ? (
         <FormAlert
           tone="info"

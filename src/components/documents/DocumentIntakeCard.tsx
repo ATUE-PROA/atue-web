@@ -2,7 +2,6 @@ import { useRef, useState } from 'react'
 import { ArrowUpRight, FileCheck2, FileText, Loader2, Paperclip, Sparkles, X } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
-import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { FormAlert } from '@/components/ui/form-alert'
 import { FormField } from '@/components/ui/form-field'
@@ -195,7 +194,7 @@ export function DocumentIntakeCard({
           label={intake.sampleLabel}
           description={
             attachedDocument
-              ? 'Remova o arquivo anexado para usar um documento de exemplo.'
+              ? 'Remova o arquivo anexado para selecionar um documento.'
               : intake.sampleHelp
           }
           className="mt-3"
@@ -260,12 +259,6 @@ export function DocumentIntakeCard({
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
               <p className="text-sm font-medium text-foreground">{selectedDocument.name}</p>
-              <Badge
-                variant="outline"
-                className="rounded-full border-blue-600/30 bg-blue-600/10 px-2 py-0.5 text-blue-700 dark:border-blue-500/30 dark:bg-blue-500/10 dark:text-blue-300"
-              >
-                Fictício
-              </Badge>
             </div>
             <p className="mt-1 text-xs text-muted-foreground">
               {selectedDocument.kind} · {selectedDocument.sizeLabel} · Atualizado em{' '}
@@ -298,12 +291,6 @@ export function DocumentIntakeCard({
       {!canAnalyze ? (
         <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{intake.selectHint}</p>
       ) : null}
-
-      <FormAlert
-        tone="info"
-        title={intake.demoNoticeTitle}
-        description={intake.demoNoticeDescription}
-      />
 
       <p className="mt-4 text-xs leading-relaxed text-muted-foreground">{intake.privacyNote}</p>
 

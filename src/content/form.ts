@@ -36,7 +36,7 @@ export const FORM_CONTENT = {
     'Documentos de privacidade e segurança disponíveis.',
   ],
   formTitle: 'Envie os dados e documentos',
-  formDescription: 'São três etapas curtas. Nada é enviado ou armazenado nesta demonstração.',
+  formDescription: 'São três etapas curtas para registrar os dados do site e os documentos.',
   nextLabel: 'Continuar',
   backLabel: 'Voltar',
   reviewTitle: 'Revise antes de enviar',
@@ -68,7 +68,7 @@ export const FORM_CONTENT = {
       label: 'E-mail de contato',
       placeholder: 'voce@empresa.com.br',
       autoComplete: 'email',
-      helpText: 'Canal para retorno sobre o envio. Nesta demonstração, nenhuma mensagem é enviada.',
+      helpText: 'Canal para retorno sobre o envio e os relatórios.',
     },
     dpoNome: {
       label: 'Encarregado pelo tratamento (DPO)',
@@ -108,7 +108,7 @@ export const FORM_CONTENT = {
     selectedCountPlural: 'arquivos selecionados',
     replaceNotice: 'Uma nova seleção substitui os arquivos anteriores.',
     removeHint: 'Para remover um arquivo, escolha novamente apenas os que deseja enviar.',
-    localOnly: 'Os arquivos permanecem no seu dispositivo e não são lidos nesta demonstração.',
+    localOnly: 'Os arquivos permanecem no seu dispositivo e não são enviados.',
   },
   lookup: {
     loading: 'Consultando CNPJ...',
@@ -119,14 +119,12 @@ export const FORM_CONTENT = {
   submitLabel: 'Enviar dados e documentos',
   submittingLabel: 'Enviando...',
   successTitle: 'Dados registrados',
-  successDescription:
-    'Esta é uma demonstração: nenhum arquivo foi enviado e nenhum dado foi armazenado.',
+  successDescription: 'Os dados do site e os documentos foram registrados para análise.',
   successNextTitle: 'Próximos passos',
-  successNextDescription: 'Você pode simular a análise de um documento ou voltar ao painel.',
+  successNextDescription: 'Você pode analisar um documento ou voltar ao painel.',
   analyzeDocumentLabel: 'Analisar documento',
   dashboardLabel: 'Ir para o painel',
   newSubmissionLabel: 'Enviar outro conjunto',
   errorTitle: 'Não foi possível enviar os dados',
   errorDescription: 'Tente novamente. Seus dados foram preservados.',
-  demoNotice: 'Ambiente de demonstração: o envio de arquivos é simulado.',
 } as const

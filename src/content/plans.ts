@@ -7,25 +7,13 @@ export const PLANS_CONTENT = {
     description:
       'Compare os planos abaixo e escolha o plano que melhor acompanha o tamanho e a maturidade da sua empresa.',
   },
-  demoBanner: {
-    title: 'Esta página é uma demonstração',
-    description:
-      'Planos, valores e limites são ilustrativos. A assinatura é simulada na memória do navegador e nenhuma cobrança é feita.',
-    loggedInCta: 'Explorar demonstração',
-    loggedOutCta: 'Entrar para explorar',
-    loggedInNote:
-      'Abre o painel com acesso de demonstração nesta sessão. Nenhuma cobrança é feita.',
-    loggedOutNote:
-      'Você entra com uma conta de demonstração e pode explorar o painel antes de escolher um plano.',
-  },
   comparison: {
     title: 'Compare os planos',
     description: 'Veja, recurso por recurso, o que muda entre Início, Cresce e Escala.',
   },
   plans: {
     title: 'Escolha o plano',
-    description:
-      'Escolha o plano que acompanha o tamanho da sua operação. Todos podem ser explorados na demonstração.',
+    description: 'Escolha o plano que acompanha o tamanho e a maturidade da sua operação.',
   },
   help: {
     title: 'Precisa de ajuda para escolher?',
@@ -225,18 +213,10 @@ export const PLAN_GATE_CONTENT = {
   currentPlanLabel: 'Plano atual',
   currentPlanCta: 'Continuar no painel',
   noPlanLabel: 'Sem plano ativo',
-  productAccess: {
-    title: 'Explore o ATUE antes de escolher',
-    description:
-      'O painel e os documentos fazem parte do plano {plan}. Você pode ver os planos ou explorar a demonstração com dados fictícios, sem cobrança.',
-    demoLabel: 'Explorar demonstração',
-    plansLabel: 'Ver planos',
-    demoNote: 'A demonstração libera o plano Cresce apenas nesta sessão e não salva dados.',
-  },
   subscription: {
     title: 'Assinar o plano {plan}?',
     description:
-      'A assinatura é simulada e não gera cobrança. O plano {plan} libera os recursos descritos na página de planos.',
+      'O plano {plan} libera os recursos descritos na página de planos. Você pode alterar ou cancelar o plano depois.',
     primaryLabel: 'Assinar {plan}',
   },
 } as const

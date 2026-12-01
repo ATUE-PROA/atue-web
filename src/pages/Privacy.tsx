@@ -51,7 +51,7 @@ export function Privacy() {
           <Link to="/contato" className={inlineLinkClasses}>
             Fale com o ATUE
           </Link>{' '}
-          — o envio também é simulado nesta demonstração.
+          — nosso time responde em até 1 dia útil.
         </p>
       </main>
 

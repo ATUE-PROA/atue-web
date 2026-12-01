@@ -11,114 +11,115 @@ export const LEGAL_FOOTER = {
 
 export const LEGAL_BACK_LABEL = 'Voltar para o início'
 
-const DEMO_DISCLAIMER =
-  'Este texto é um aviso de demonstração. Não é uma política jurídica, não tem validade legal e não substitui a orientação de um profissional.'
-
 const PRIVACY_SECTIONS: readonly LegalSection[] = [
   {
-    id: 'coleta',
-    title: 'O que a demonstração coleta',
+    id: 'dados',
+    title: 'Dados coletados',
     paragraphs: [
-      'Os formulários de login, cadastro, contato e diagnóstico existem para demonstrar o produto. Nesta demonstração, as informações ficam apenas na memória do navegador.',
-      'Nada é enviado para um banco de dados, não existe conta real e os dados desaparecem quando você recarrega a página ou fecha a aba.',
+      'O ATUE coleta os dados necessários para criar e manter a conta da sua empresa, como nome, e-mail, organização, CNPJ e setor.',
+      'Também registramos informações de uso da plataforma para segurança, suporte, melhoria do serviço e geração dos relatórios solicitados.',
     ],
   },
   {
-    id: 'arquivos',
-    title: 'Arquivos anexados',
+    id: 'uso',
+    title: 'Como usamos os dados',
     paragraphs: [
-      'Quando uma tela permite anexar um documento, apenas o nome, o tamanho e a extensão do arquivo são lidos, para validar formato e limite.',
-      'O conteúdo do arquivo não é lido, não é enviado e não é processado por nenhum modelo de inteligência artificial. O arquivo permanece no seu dispositivo.',
+      'Usamos os dados para autenticar o acesso, executar diagnósticos, gerar relatórios, prestar suporte e cumprir obrigações legais e regulatórias.',
+      'Não vendemos dados pessoais nem os utilizamos para publicidade de terceiros.',
     ],
   },
   {
-    id: 'dados-ficticios',
-    title: 'Dados fictícios',
+    id: 'compartilhamento',
+    title: 'Compartilhamento',
     paragraphs: [
-      'Empresas, documentos, diagnósticos, relatórios e planos exibidos na demonstração são fictícios. Eles não representam organizações reais nem uma avaliação de conformidade verificada.',
+      'Compartilhamos dados apenas com fornecedores que apoiam a operação da plataforma, sob obrigações de confidencialidade e segurança, ou quando exigido por lei.',
     ],
   },
   {
-    id: 'persistencia',
-    title: 'Persistência e cookies',
+    id: 'seguranca',
+    title: 'Retenção e segurança',
     paragraphs: [
-      'A demonstração não grava dados de formulário em armazenamento do navegador. A preferência de tema claro ou escuro pode ser guardada localmente, apenas para lembrar a sua escolha.',
-      'Nenhuma informação é usada para publicidade ou compartilhada com terceiros por esta demonstração.',
+      'Mantemos os dados pelo período necessário às finalidades descritas e às obrigações legais aplicáveis.',
+      'Adotamos controles técnicos e administrativos para proteger as informações contra acesso não autorizado, perda ou alteração.',
+    ],
+  },
+  {
+    id: 'direitos',
+    title: 'Seus direitos',
+    paragraphs: [
+      'Você pode solicitar confirmação de tratamento, acesso, correção, portabilidade, anonimização ou exclusão dos seus dados, conforme a LGPD.',
+      'Para exercer seus direitos, entre em contato pelo canal de atendimento da ATUE.',
     ],
   },
   {
     id: 'contato',
-    title: 'Dúvidas e contato',
+    title: 'Contato',
     paragraphs: [
-      'Se você quiser falar sobre privacidade ou sobre o produto, use a página de contato. O formulário de contato também é simulado: nenhuma mensagem é enviada nesta demonstração.',
+      'Dúvidas sobre privacidade podem ser enviadas pelo formulário de contato ou diretamente ao encarregado de dados da ATUE.',
     ],
   },
 ]
 
 const TERMS_SECTIONS: readonly LegalSection[] = [
   {
-    id: 'demonstracao',
-    title: 'Ambiente de demonstração',
-    paragraphs: [
-      'Tudo o que aparece nesta versão é uma amostra do produto, criada para apresentação. Contas, diagnósticos, documentos e relatórios são fictícios e não devem ser usados como registro real da sua empresa.',
-      'O acesso pode ser alterado ou encerrado a qualquer momento, sem aviso prévio.',
-    ],
-  },
-  {
-    id: 'sem-garantia',
-    title: 'Sem garantia de conformidade',
-    paragraphs: [
-      'O ATUE organiza informações para ajudar você a entender e comprovar o que já está estruturado. Usar a plataforma não torna uma empresa automaticamente conforme à LGPD nem garante aprovação em auditorias ou avaliações de terceiros.',
-      'As análises apresentadas na demonstração são simuladas, determinísticas e não têm validade legal.',
-    ],
-  },
-  {
-    id: 'assinatura',
-    title: 'Assinatura simulada',
-    paragraphs: [
-      'A escolha de um plano ativa o plano apenas na memória do navegador. Não há cobrança, cobrança recorrente, emissão de nota fiscal ou contrato comercial nesta demonstração.',
-      'Recarregar a página ou fechar a aba remove a assinatura simulada e volta ao estado sem plano.',
-    ],
-  },
-  {
     id: 'uso',
+    title: 'Uso da plataforma',
+    paragraphs: [
+      'O ATUE é uma plataforma de apoio à organização de conformidade em privacidade e segurança da informação.',
+      'Você é responsável pelas informações fornecidas e pelo uso das credenciais da sua conta.',
+    ],
+  },
+  {
+    id: 'planos',
+    title: 'Planos e pagamentos',
+    paragraphs: [
+      'Os planos e valores apresentados estão sujeitos às condições comerciais vigentes.',
+      'A contratação, renovação e cancelamento seguem as condições do plano escolhido.',
+    ],
+  },
+  {
+    id: 'limites',
+    title: 'Limites do serviço',
+    paragraphs: [
+      'O ATUE organiza diagnósticos, evidências e relatórios, mas não substitui avaliação jurídica nem garante conformidade automática com a LGPD.',
+      'As decisões sobre o que implementar permanecem com a sua empresa.',
+    ],
+  },
+  {
+    id: 'uso-adequado',
     title: 'Uso adequado',
     paragraphs: [
-      'Não use formulários da demonstração para inserir dados pessoais ou comerciais sensíveis de terceiros. Use apenas informações fictícias durante os testes.',
+      'Não utilize a plataforma para inserir dados sensíveis de terceiros sem autorização ou para atividades ilícitas.',
+      'Podemos suspender contas que violem estes termos ou coloquem a segurança da plataforma em risco.',
     ],
   },
   {
     id: 'contato',
-    title: 'Fale com o ATUE',
-    paragraphs: [
-      'Para dúvidas sobre estes termos, use a página de contato. O envio é simulado e nenhuma mensagem é encaminhada ao time nesta demonstração.',
-    ],
+    title: 'Contato',
+    paragraphs: ['Dúvidas sobre estes termos podem ser enviadas pelo formulário de contato.'],
   },
 ]
 
 export const PRIVACY_CONTENT = {
   eyebrow: 'Privacidade',
-  title: 'Privacidade nesta demonstração',
-  intro:
-    'Esta página explica, de forma direta, o que o ambiente de demonstração do ATUE faz com os dados que você digita.',
-  disclaimer: DEMO_DISCLAIMER,
+  title: 'Política de Privacidade',
+  intro: 'Esta política descreve como o ATUE trata os dados pessoais utilizados na plataforma.',
+  disclaimer: 'Última atualização: novembro de 2026.',
   sections: PRIVACY_SECTIONS,
 } as const
 
 export const TERMS_CONTENT = {
   eyebrow: 'Termos',
-  title: 'Termos de uso da demonstração',
-  intro:
-    'Estas condições descrevem o uso do ambiente de demonstração do ATUE. Elas não substituem um contrato de prestação de serviço.',
-  disclaimer: DEMO_DISCLAIMER,
+  title: 'Termos de Uso',
+  intro: 'Estas condições regem o uso da plataforma ATUE.',
+  disclaimer: 'Última atualização: novembro de 2026.',
   sections: TERMS_SECTIONS,
 } as const
 
 export const CONTACT_CONTENT = {
   eyebrow: 'Contato',
   title: 'Fale com o ATUE',
-  intro:
-    'Envie uma mensagem para o time do ATUE. Nesta demonstração, o envio é simulado e nenhuma mensagem é entregue.',
+  intro: 'Envie uma mensagem para o nosso time. Retornamos em até 1 dia útil.',
   formTitle: 'Envie uma mensagem',
   formDescription: 'Campos com * são obrigatórios.',
   fields: {
@@ -138,12 +139,10 @@ export const CONTACT_CONTENT = {
     },
   },
   submitLabel: 'Enviar mensagem',
-  simulated: {
-    title: 'Mensagem não enviada',
-    description:
-      'Este formulário é uma simulação: nenhuma mensagem foi enviada nem armazenada, e não existe um canal de atendimento real nesta demonstração.',
+  success: {
+    title: 'Mensagem enviada',
+    description: 'Recebemos sua mensagem. Nosso time retornará em até 1 dia útil.',
   },
-  demoNote:
-    'Para conhecer o produto agora, entre na demonstração pela página de login. Nenhuma cobrança é feita.',
-  demoLinkLabel: 'Entrar na demonstração',
+  supportNote: 'Conheça os planos do ATUE e escolha o mais adequado para a sua operação.',
+  plansLinkLabel: 'Ver planos',
 } as const

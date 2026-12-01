@@ -28,7 +28,7 @@ export function mockSignIn(payload: LoginFormValues): Promise<UserToken> {
     token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.mockSignInToken',
     user: {
       id: 'user-123',
-      name: 'Usuário de demonstração',
+      name: 'Usuário ATUE',
       email: payload.email.trim(),
       organizationId: 'org-456',
     },
@@ -36,9 +36,9 @@ export function mockSignIn(payload: LoginFormValues): Promise<UserToken> {
 }
 
 export function mockSubmitForm(payload: FormValues): Promise<FormSubmission> {
-  void payload // nada é persistido nesta simulação
+  void payload // nada é persistido
   return resolveAfter({
-    protocol: 'DEMO-2026',
+    protocol: 'ATUE-2026',
     receivedAt: new Date().toISOString(),
   })
 }

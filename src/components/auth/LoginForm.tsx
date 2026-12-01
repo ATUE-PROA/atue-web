@@ -23,7 +23,7 @@ import { LOGIN_CONTENT } from '@/content/login'
 import { useAuth } from '@/contexts/auth-context'
 import { usePlan } from '@/contexts/plan-context'
 import { loginSchema } from '@/lib/login'
-import { signIn, startDemoSession } from '@/services/auth'
+import { signIn } from '@/services/auth'
 import type { LoginFormValues } from '@/types/login.types'
 
 const inputClasses =
@@ -44,9 +44,7 @@ const {
   errorTitle,
   errorDescription,
   recovery,
-  demo,
   legal,
-  demoNotice,
   signUpQuestion,
   signUpLabel,
   plansLabel,
@@ -55,7 +53,7 @@ const {
 export function LoginForm() {
   const navigate = useNavigate()
   const { signIn: startSession } = useAuth()
-  const { activePlan, resetPlan, subscribe } = usePlan()
+  const { resetPlan } = usePlan()
   const [hasError, setHasError] = useState(false)
 
   const {
@@ -81,16 +79,6 @@ export function LoginForm() {
     } catch {
       setHasError(true)
     }
-  }
-
-  const handleDemoAccess = () => {
-    startSession(startDemoSession())
-
-    if (!activePlan) {
-      subscribe('growth')
-    }
-
-    navigate('/dashboard', { replace: true })
   }
 
   return (
@@ -167,22 +155,7 @@ export function LoginForm() {
         </Button>
       </form>
 
-      <div className="mt-4 space-y-2 border-t border-border pt-4">
-        <Button
-          type="button"
-          variant="outline"
-          size="xl"
-          className="h-auto min-h-11 w-full py-2.5 whitespace-normal"
-          onClick={handleDemoAccess}
-        >
-          {demo.cta}
-        </Button>
-        <p className="text-center text-xs leading-relaxed text-muted-foreground">{demo.note}</p>
-      </div>
-
-      <p className="mt-4 text-xs leading-relaxed text-muted-foreground">{demoNotice}</p>
-
-      <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
+      <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
         {legal.intro}{' '}
         <Link to="/termos" className={linkClasses}>
           {legal.terms}

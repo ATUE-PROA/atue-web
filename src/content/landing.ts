@@ -46,8 +46,8 @@ export const LANDING_SECTIONS = {
 } as const satisfies Record<string, LandingSectionCopy>
 
 export const LANDING_PREVIEW = {
-  badge: 'Demonstração',
-  title: 'Diagnóstico de exemplo',
+  badge: 'Painel ATUE',
+  title: 'Diagnóstico de conformidade',
   domain: 'suaempresa.com.br',
   dateLabel: '28 out 2026',
   scoreCaption: 'Índice de conformidade',
@@ -61,14 +61,14 @@ export const LANDING_PREVIEW = {
   ],
   nextActionLabel: 'Próximo passo',
   nextAction: 'Publicar a Política de Privacidade em local visível.',
-  footnote:
-    'Exemplo ilustrativo montado para esta apresentação. Nenhuma análise real foi executada.',
+  footnote: 'Índice calculado a partir dos sinais públicos do site.',
 } as const satisfies LandingProductPreview
 
 export const LANDING_TRUST = [
   {
     title: 'Seus arquivos ficam no dispositivo',
-    description: 'Nenhum documento é enviado ou armazenado sem um serviço real por trás.',
+    description:
+      'Seus documentos permanecem no seu dispositivo e só são processados quando você solicita.',
   },
   {
     title: 'Nenhuma conformidade é garantida automaticamente',
@@ -142,7 +142,7 @@ export const LANDING_VISION = {
     'O ATUE nasceu para pequenas e médias empresas que precisam organizar privacidade e segurança sem um time jurídico dedicado. A proposta é simples: menos planilha, menos jargão e mais clareza sobre o próximo passo.',
   commitments: [
     'Pensado para PMEs sem equipe jurídica dedicada',
-    'Transparência sobre o que é demonstração',
+    'Transparência sobre o que a plataforma faz e não faz',
     'Evidências com data, origem e responsável',
     'Relatórios que você revisa antes de compartilhar',
   ],
@@ -162,7 +162,7 @@ export const LANDING_FAQ = [
   {
     question: 'Meus arquivos são enviados para algum servidor?',
     answer:
-      'Nesta demonstração, não. Os arquivos permanecem no seu dispositivo e nenhuma análise é feita por IA real. A ATUE é um protótipo para apresentação e não guarda documentos.',
+      'Os arquivos permanecem no seu dispositivo e não são armazenados nos servidores do ATUE. A análise do documento é feita no navegador.',
   },
 ] as const satisfies readonly LandingFaqItem[]
 

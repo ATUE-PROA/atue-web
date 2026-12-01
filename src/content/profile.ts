@@ -13,8 +13,8 @@ export const PROFILE_CONTENT = {
   personal: {
     title: 'Dados pessoais',
     avatarButton: 'Alterar foto',
-    avatarSuccessTitle: 'Prévia local da foto',
-    avatarSuccessDescription: 'A imagem não é enviada nem salva nesta demonstração.',
+    avatarSuccessTitle: 'Foto atualizada',
+    avatarSuccessDescription: 'A nova imagem foi aplicada ao seu perfil.',
     avatarErrorTitle: 'Não foi possível usar esta imagem',
     avatarErrorDescription: 'Selecione uma imagem PNG, JPG ou WebP de até 2 MB.',
     fields: {
@@ -97,12 +97,10 @@ export const PROFILE_CONTENT = {
   actions: {
     saveLabel: 'Salvar perfil',
     savingLabel: 'Salvando perfil...',
-    successTitle: 'Perfil salvo na demonstração',
-    successDescription:
-      'As alterações valem apenas nesta sessão e não são persistidas em um servidor real.',
+    successTitle: 'Perfil salvo',
+    successDescription: 'As alterações foram aplicadas ao seu perfil.',
     errorTitle: 'Não foi possível salvar o perfil',
     errorDescription: 'Tente novamente. Os valores preenchidos permanecem na tela.',
-    demoNotice: 'Ambiente de demonstração: as alterações não serão salvas.',
   },
 } as const
 

@@ -110,7 +110,7 @@ Every route must be reachable through a visible control on another screen and mu
 - Auth contract: `{ token, tokenType, expiresAt, user: { id, name, email, organizationId } }`. Registration payload: `{ name, email, organizationName, cnpj, sector, password }`.
 - Diagnostic contract: `{ id, organizationId, score, createdAt, url, issues: [{ id, name, severity, description, explanation, recommendation }], degraded }`, with `severity: 'alta' | 'media' | 'baixa'`. `status` and `summary` are derived in `src/lib/diagnostics.ts`.
 - The web never calls an LLM or the AI service directly. All AI work goes through the Core.
-- `getDiagnostic` deliberately returns `null` when `VITE_API_URL` is set because the Core API does not yet expose history reads. The dashboard then shows the empty state.
+- `getDiagnostic` returns the latest result kept in memory when `VITE_API_URL` is set; the Core API still does not expose history reads. The cache survives route changes but not a full reload. Document analysis (local/demo) also updates this cache, so the dashboard reflects the latest generated analysis. It never fabricates a diagnostic when nothing has been generated.
 - Mocks are imported only by services, not by components or pages. Migrate direct imports when the feature is touched.
 - The JWT stays in module memory only; reload ends the session. Do not move it to `localStorage` without a reviewed security design.
 - Plan access is a visual/experience gate (dashboard, documents, profile, settings), not backend authorization.

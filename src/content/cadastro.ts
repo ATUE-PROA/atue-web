@@ -3,19 +3,19 @@ export const CADASTRO_CONTENT = {
   title: 'Crie a conta da sua empresa',
   description:
     'Organize documentos, acompanhe pendências e demonstre conformidade para clientes e auditorias.',
-  domainLabel: 'Domínio conectado',
+  domainLabel: 'Domínio da empresa',
   domainNote:
-    'O domínio contextualiza o diagnóstico desta demonstração. Nada é acessado, escaneado ou monitorado automaticamente.',
+    'O domínio será usado no diagnóstico da empresa. Você pode atualizar depois nas configurações.',
   nextSteps: {
     title: 'O que acontece depois',
     items: [
-      'Você cria a conta de demonstração.',
-      'Escolhe um plano ou explora a demonstração.',
+      'Você cria a conta da empresa.',
+      'Escolhe o plano mais adequado.',
       'Gera o primeiro diagnóstico no painel.',
     ],
   },
   formTitle: 'Dados da conta',
-  formDescription: 'Preencha os dados abaixo para criar sua conta de demonstração.',
+  formDescription: 'Preencha os dados abaixo para criar a conta da sua empresa.',
   fields: {
     nome: {
       label: 'Seu nome',
@@ -55,7 +55,7 @@ export const CADASTRO_CONTENT = {
     number: 'Pelo menos um número',
   },
   consent: {
-    label: 'Li e concordo com os Termos de uso e a Política de privacidade desta demonstração.',
+    label: 'Li e concordo com os Termos de uso e a Política de privacidade.',
     termsLink: 'Ler os termos',
     privacyLink: 'Ler a privacidade',
   },
@@ -67,11 +67,10 @@ export const CADASTRO_CONTENT = {
     width: 1300,
     height: 868,
   },
-  successTitle: 'Conta de demonstração criada',
+  successTitle: 'Conta criada com sucesso',
   successDescription: 'Você será encaminhado para a escolha do plano.',
   errorTitle: 'Não foi possível concluir o cadastro',
   errorDescription: 'Tente novamente. Seus dados foram preservados.',
-  demoNotice: 'Este é um ambiente de demonstração: nenhuma conta real será criada.',
   signInQuestion: 'Já tem uma conta?',
   signInLabel: 'Entrar',
   plansLabel: 'Comparar planos',
